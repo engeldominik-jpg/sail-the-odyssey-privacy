@@ -17,26 +17,36 @@
 <body>
 
 <h1>Privacy Policy</h1>
-<p class="sub">Walk the Inferno (Android) · Effective 16 December 2026 · <a href="#de">Deutsche Fassung unten</a></p>
+<p class="sub">Walk the Inferno (Android) · Effective 17 December 2026 · <a href="#de">Deutsche Fassung unten</a></p>
 
-<p>Walk the Inferno is a walking app. It turns the steps you take into a descent from the dark wood to the stars. This policy explains what data the app touches and what happens to it. The short version: everything stays on your phone unless you deliberately join a company, and even then only a name you choose and how far you have walked.</p>
+<p>Walk the Inferno is a walking app. It turns the steps you take into a descent from the dark wood to the stars. This policy explains what data the app touches and what happens to it. The short version: everything stays on your phone unless you choose otherwise. If you join a company, the people in it see a name you choose and how far you have walked. If you sign in with Google, your journey is saved for you alone.</p>
 
 <h2>What the app reads</h2>
 <ul>
   <li><strong>Step count.</strong> The app reads the step counter sensor built into your phone. This requires the Android permission <em>Physical activity</em> (ACTIVITY_RECOGNITION). Steps are the only sensor data the app uses. If you decline the permission, the app still works, but the descent does not advance.</li>
-  <li><strong>Health Connect (optional).</strong> Under <em>Journal › Step counting › Read from Health Connect</em> you can choose to take your daily step count from Health Connect instead of the phone's sensor, for example when a watch or another fitness app records it. The app then asks Health Connect for read access to <em>Steps</em> only, and optionally for background access so it can refresh while closed. It reads daily totals for the last 30 days, writes nothing to Health Connect, and shares nothing it reads. You can withdraw the access at any time in Health Connect or by switching the option off.</li>
+  <li><strong>Health Connect (optional).</strong> Under <em>Journal › Step counting › Read from Health Connect</em> you can choose to take your daily step count from Health Connect instead of the phone's sensor, for example when a watch or another fitness app records it. The app then asks Health Connect for read access to <em>Steps</em> only, and optionally for background access so it can refresh while closed. It reads daily totals for the last 30 days, writes nothing to Health Connect, and passes nothing it reads to anyone. If you sign in with Google, the daily totals are part of the journey saved for you, as described below. You can withdraw the access at any time in Health Connect or by switching the option off.</li>
   <li><strong>Height.</strong> You enter your height so steps can be converted into kilometers. You can change it at any time.</li>
 </ul>
 
 <h2>What the app stores</h2>
-<p>The app stores, on your device only: your daily step counts, the kilometers credited from them, the chapters you have opened and read, your settings (height, theme, notification and sound preferences), and whether you own the Pilgrim upgrade.</p>
+<p>The app stores on your device: your daily step counts, the kilometers credited from them, the chapters you have opened and read, your settings (height, theme, notification and sound preferences), and whether you own the Pilgrim upgrade.</p>
 
 <h2>What leaves your phone</h2>
-<p><strong>Nothing, unless you join a company or use Play Games saved games.</strong> The app has no analytics, no advertising, and no third-party tracking SDK. Your step counts, your daily records and your reading are never uploaded to us, and there is no account of any kind until you choose to walk in company. The two exceptions are described below.</p>
+<p><strong>Nothing, unless you sign in with Google, join a company or use Play Games saved games.</strong> The app has no analytics, no advertising, and no third-party tracking SDK. Your step counts, your daily records and your reading are uploaded only if you sign in with Google, and there is no account of any kind until you sign in or choose to walk in company. These exceptions are described below.</p>
 <p>One thing is sent by a Google library rather than by us, and only when you use the company's code scanner: the scanner is part of Google's ML Kit, and when you open it, ML Kit sends Google technical usage and diagnostic information about the library itself, such as its version, the app's name and version, the device model and Android version, and whether its operations succeeded. It contains no steps, no descent data and nothing you type. Google uses it to maintain and improve ML Kit; we never receive it.</p>
 
+<h2>Sign in with Google (optional)</h2>
+<p>Under Journal you can sign in with your Google account, so that your journey comes back after a reinstall or on a new phone. The app works in full without it.</p>
+<ul>
+  <li><strong>What is stored.</strong> From Google: your email address, your name and the address of your profile picture, as Google passes them on with the sign-in, and an account identifier. From the app: your step count and distance for each day, including days read from Health Connect if that is your source, the day you began, the chapters you have read, your cloaks, the state of your trial week, and which hints and notices the app has already shown you. Not your height, not your settings, and no location.</li>
+  <li><strong>Why.</strong> Only to give your journey back to you. It is not analyzed, not used for advertising, and not passed on. The legal basis is your consent, which you can withdraw at any time by deleting the save.</li>
+  <li><strong>Who can see it.</strong> Only your own account can read the saved journey through the app. People in your company do not see it, nor your email address. As operators of the database we are technically able to open it, and do so only if you ask us for help.</li>
+  <li><strong>Who processes it.</strong> Google Firebase, as for the company below. The saved journey is in the European Union; Firebase Authentication, which holds the sign-in itself, also runs in the United States.</li>
+  <li><strong>Deleting it.</strong> Journal &rsaquo; Delete the save removes the saved journey, your company account and the sign-in from the server at once. Signing out alone keeps the save for your next sign-in. Without the app, email domino051@gmail.com from the address you signed in with; we delete it within 30 days.</li>
+</ul>
+
 <h2>The company (optional)</h2>
-<p>The company is an opt-in part of the Pilgrim upgrade that lets people who know each other see one another's progress. It is off until you open <em>Journal &rsaquo; Your company</em>, choose a name, and scan somebody's code. If you never do, nothing in this section applies to you and nothing leaves your phone.</p>
+<p>The company is an opt-in part of the Pilgrim upgrade that lets people who know each other see one another's progress. It is off until you open <em>Journal &rsaquo; Your company</em>, choose a name, and scan somebody's code. If you never do, nothing in this section applies to you and nothing leaves your phone for it.</p>
 <ul>
   <li><strong>What is stored.</strong> An anonymous account identifier created for your device, the display name you type, how far you have walked in kilometers, and the color of your cloak. With them, the server keeps whether your Pilgrim purchase was confirmed and when it was last checked, and when the record was created; and, separately, a record linking your Google Play purchase to that anonymous account, so one purchase cannot unlock many accounts. The purchase receipt is stored only as a one-way hash, and if Google Play reports a refund, the server notes the refund against that hash. Nothing else: not your step counts, not your daily records, not which chapters you have read, and not your location. The app never asks for and never has access to location data.</li>
   <li><strong>Who can see it.</strong> Only people you have added by scanning a code, and only for as long as they are in your company. They see your record as it is stored: your name, your distance, the color of your cloak, when you last reported it, whether your purchase is confirmed and when it was checked, and when you joined. They never see the purchase record. There is no directory, no search, and no way for a stranger to look you up: the database is configured so that a person's record can only be read by someone they are already walking with.</li>
@@ -67,7 +77,7 @@
 <p><em>Journal › Start again › Reset the descent</em> erases every step, kilometer and chapter. Uninstalling the app removes all of its data from the device.</p>
 
 <h2 id="delete">Deleting your company account</h2>
-<p>If you never joined a company, there is no account to delete. If you did, there are two ways:</p>
+<p>If you never signed in with Google or joined a company, there is no account to delete. For a Google sign-in, use Journal &rsaquo; Delete the save, or write to us as described under &ldquo;Sign in with Google&rdquo;; this also deletes your company account. If you only joined a company, there are two ways:</p>
 <ul>
   <li><strong>In the app:</strong> <em>Journal &rsaquo; Your company &rsaquo; Leave the company entirely</em>. This deletes the account at once.</li>
   <li><strong>Without the app</strong>, for example after uninstalling it or losing the phone: email <a href="mailto:domino051@gmail.com?subject=Delete%20my%20company%20account">domino051@gmail.com</a> with the subject &ldquo;Delete my company account&rdquo;. Give the name you walked under and, if you can, the name of one person in your company, because names are not unique. We delete the account within 30 days and reply when it is done.</li>
@@ -75,7 +85,7 @@
 <p>Either way, what is deleted is everything the company section above lists: the anonymous account, your name, your distance, every connection to you, and the link between your purchase and that account. What stays is Google Play's notices about purchases and refunds, each filed under a one-way hash of the receipt and linked to no account and no name, so that a refunded receipt cannot unlock a new account. Your Pilgrim purchase itself stays with your Google account and is restored on any phone.</p>
 
 <h2>Children</h2>
-<p>The app is not directed at children under 13. Unless you join a company, it collects no personal data from anyone; if you do, the only personal data involved is a display name you choose yourself.</p>
+<p>The app is not directed at children under 13. Unless you sign in with Google or join a company, it collects no personal data from anyone.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version is published at this address with a new effective date.</p>
@@ -86,27 +96,37 @@
 <hr>
 
 <h1 id="de" lang="de">Datenschutzerklärung</h1>
-<p class="sub" lang="de">Walk the Inferno (Android) · Stand 16. Dezember 2026</p>
+<p class="sub" lang="de">Walk the Inferno (Android) · Stand 17. Dezember 2026</p>
 
 <div lang="de">
-<p>Walk the Inferno ist eine Schrittzähler-App. Sie verwandelt deine Schritte in einen Abstieg vom dunklen Wald zu den Sternen. Diese Erklärung beschreibt, welche Daten die App berührt und was damit geschieht. Kurz gesagt: Alles bleibt auf deinem Telefon, es sei denn, du trittst bewusst einer Gruppe von Gefährten bei, und selbst dann nur ein selbst gewählter Name und die zurückgelegte Strecke.</p>
+<p>Walk the Inferno ist eine Schrittzähler-App. Sie verwandelt deine Schritte in einen Abstieg vom dunklen Wald zu den Sternen. Diese Erklärung beschreibt, welche Daten die App berührt und was damit geschieht. Kurz gesagt: Alles bleibt auf deinem Telefon, solange du nichts anderes wählst. Gehst du mit Gefährten, sehen sie einen selbst gewählten Namen und deine Strecke. Meldest du dich über Google an, wird deine Reise nur für dich gespeichert.</p>
 
 <h2>Was die App liest</h2>
 <ul>
   <li><strong>Schrittzahl.</strong> Die App liest den im Telefon eingebauten Schrittzähler-Sensor. Dafür braucht sie die Android-Berechtigung <em>Körperliche Aktivität</em> (ACTIVITY_RECOGNITION). Schritte sind die einzigen Sensordaten, die die App verwendet. Lehnst du die Berechtigung ab, funktioniert die App weiter, der Abstieg schreitet dann aber nicht voran.</li>
-  <li><strong>Health Connect (optional).</strong> Unter <em>Tagebuch › Schrittzählung › Aus Health Connect lesen</em> kannst du deine tägliche Schrittzahl statt vom Sensor des Telefons aus Health Connect beziehen, etwa wenn eine Uhr oder eine andere Fitness-App sie aufzeichnet. Die App bittet Health Connect dann nur um Lesezugriff auf <em>Schritte</em> sowie optional um Hintergrundzugriff, damit sie auch geschlossen aktualisieren kann. Sie liest Tagessummen der letzten 30 Tage, schreibt nichts in Health Connect und gibt nichts davon weiter. Du kannst den Zugriff jederzeit in Health Connect entziehen oder die Option abschalten.</li>
+  <li><strong>Health Connect (optional).</strong> Unter <em>Tagebuch › Schrittzählung › Aus Health Connect lesen</em> kannst du deine tägliche Schrittzahl statt vom Sensor des Telefons aus Health Connect beziehen, etwa wenn eine Uhr oder eine andere Fitness-App sie aufzeichnet. Die App bittet Health Connect dann nur um Lesezugriff auf <em>Schritte</em> sowie optional um Hintergrundzugriff, damit sie auch geschlossen aktualisieren kann. Sie liest Tagessummen der letzten 30 Tage, schreibt nichts in Health Connect und gibt nichts davon an andere weiter. Meldest du dich über Google an, gehören die Tagessummen zu der Reise, die für dich gespeichert wird, wie unten beschrieben. Du kannst den Zugriff jederzeit in Health Connect entziehen oder die Option abschalten.</li>
   <li><strong>Körpergröße.</strong> Du gibst deine Größe an, damit Schritte in Kilometer umgerechnet werden können. Du kannst sie jederzeit ändern.</li>
 </ul>
 
 <h2>Was die App speichert</h2>
-<p>Die App speichert ausschließlich auf deinem Gerät: deine täglichen Schrittzahlen, die daraus gutgeschriebenen Kilometer, die geöffneten und gelesenen Kapitel, deine Einstellungen (Größe, Design, Benachrichtigungs- und Toneinstellungen) und ob du die Pilgrim-Erweiterung besitzt.</p>
+<p>Die App speichert auf deinem Gerät: deine täglichen Schrittzahlen, die daraus gutgeschriebenen Kilometer, die geöffneten und gelesenen Kapitel, deine Einstellungen (Größe, Design, Benachrichtigungs- und Toneinstellungen) und ob du die Pilgrim-Erweiterung besitzt.</p>
 
 <h2>Was dein Telefon verlässt</h2>
-<p><strong>Nichts, solange du keinen Gefährten beitrittst und keine Play-Games-Spielstände nutzt.</strong> Die App hat keine Analyse-Dienste, keine Werbung und kein Tracking-SDK von Dritten. Deine Schrittzahlen, deine Tagesaufzeichnungen und dein Leseverlauf werden nie zu uns hochgeladen, und es gibt überhaupt kein Konto, bis du dich entscheidest, mit Gefährten zu gehen. Die beiden Ausnahmen sind unten beschrieben.</p>
+<p><strong>Nichts, solange du dich nicht über Google anmeldest, keinen Gefährten beitrittst und keine Play-Games-Spielstände nutzt.</strong> Die App hat keine Analyse-Dienste, keine Werbung und kein Tracking-SDK von Dritten. Deine Schrittzahlen, deine Tagesaufzeichnungen und dein Leseverlauf werden nur hochgeladen, wenn du dich über Google anmeldest, und es gibt überhaupt kein Konto, bis du dich anmeldest oder mit Gefährten gehst. Diese Ausnahmen sind unten beschrieben.</p>
 <p>Eines wird von einer Google-Bibliothek gesendet, nicht von uns, und nur wenn du den Codescanner für Einladungen benutzt: Der Scanner gehört zu Googles ML Kit, und wenn du ihn öffnest, sendet ML Kit technische Nutzungs- und Diagnosedaten über die Bibliothek selbst an Google, etwa ihre Version, Name und Version der App, das Gerätemodell und die Android-Version und ob ihre Vorgänge gelungen sind. Darin sind keine Schritte, keine Reisedaten und nichts, was du eingibst. Google nutzt sie, um ML Kit zu pflegen und zu verbessern; wir erhalten sie nie.</p>
 
+<h2>Über Google anmelden (optional)</h2>
+<p>Im Tagebuch kannst du dich mit deinem Google-Konto anmelden, damit deine Reise nach einer Neuinstallation oder auf einem neuen Telefon zurückkommt. Die App funktioniert auch ohne Anmeldung vollständig.</p>
+<ul>
+  <li><strong>Was gespeichert wird.</strong> Von Google: deine E-Mail-Adresse, dein Name und die Adresse deines Profilbilds, so wie Google sie bei der Anmeldung übergibt, und eine Kontokennung. Aus der App: deine Schrittzahl und Strecke für jeden Tag, auch aus Health Connect gelesene Tage, wenn das deine Quelle ist, der Tag deines Aufbruchs, die gelesenen Kapitel, deine Umhänge, der Stand deiner Probewoche und welche Hinweise die App dir schon gezeigt hat. Nicht deine Größe, nicht deine Einstellungen und kein Standort.</li>
+  <li><strong>Wozu.</strong> Nur, um dir deine Reise zurückzugeben. Sie wird nicht ausgewertet, nicht für Werbung genutzt und nicht weitergegeben. Rechtsgrundlage ist deine Einwilligung, die du jederzeit zurücknehmen kannst, indem du den Speicherstand löschst.</li>
+  <li><strong>Wer es sehen kann.</strong> Über die App kann nur dein eigenes Konto die gespeicherte Reise lesen. Deine Gefährten sehen weder sie noch deine E-Mail-Adresse. Als Betreiber der Datenbank könnten wir sie technisch öffnen und tun das nur, wenn du uns um Hilfe bittest.</li>
+  <li><strong>Wer es verarbeitet.</strong> Google Firebase, wie unten bei den Gefährten. Die gespeicherte Reise liegt in der Europäischen Union; Firebase Authentication, das die Anmeldung selbst verwahrt, läuft auch in den USA.</li>
+  <li><strong>Löschen.</strong> Tagebuch &rsaquo; Speicherstand löschen entfernt die gespeicherte Reise, dein Gefährtenkonto und die Anmeldung sofort vom Server. Abmelden allein lässt den Speicherstand für die nächste Anmeldung stehen. Ohne die App genügt eine E-Mail an domino051@gmail.com von der Adresse, mit der du angemeldet warst; wir löschen innerhalb von 30 Tagen.</li>
+</ul>
+
 <h2>Gefährten (optional)</h2>
-<p>Die Gefährten sind ein freiwilliger Teil der Pilgrim-Erweiterung, mit dem Leute, die einander kennen, ihren Fortschritt gegenseitig sehen können. Die Funktion ist aus, bis du <em>Tagebuch &rsaquo; Deine Gefährten</em> öffnest, einen Namen wählst und den Code einer anderen Person scannst. Tust du das nie, gilt dieser Abschnitt nicht für dich und es verlässt nichts dein Telefon.</p>
+<p>Die Gefährten sind ein freiwilliger Teil der Pilgrim-Erweiterung, mit dem Leute, die einander kennen, ihren Fortschritt gegenseitig sehen können. Die Funktion ist aus, bis du <em>Tagebuch &rsaquo; Deine Gefährten</em> öffnest, einen Namen wählst und den Code einer anderen Person scannst. Tust du das nie, gilt dieser Abschnitt nicht für dich und es verlässt dafür nichts dein Telefon.</p>
 <ul>
   <li><strong>Was gespeichert wird.</strong> Eine anonyme, für dein Gerät erzeugte Kennung, der von dir eingegebene Anzeigename, deine gegangene Strecke in Kilometern und die Farbe deines Umhangs. Dazu vermerkt der Server, ob dein Pilgrim-Kauf bestätigt ist und wann er zuletzt geprüft wurde, und wann der Eintrag angelegt wurde; außerdem, getrennt davon, einen Eintrag, der deinen Google-Play-Kauf mit diesem anonymen Konto verbindet, damit ein Kauf nicht viele Konten freischaltet. Der Kaufbeleg wird dabei nur als Einweg-Hash gespeichert, und meldet Google Play eine Erstattung, vermerkt der Server sie unter diesem Hash. Sonst nichts: keine Schrittzahlen, keine Tagesaufzeichnungen, keine gelesenen Kapitel und kein Standort. Die App fragt niemals nach Standortdaten und hat auch keinen Zugriff darauf.</li>
   <li><strong>Wer es sehen kann.</strong> Nur Personen, die du durch Scannen eines Codes hinzugefügt hast, und nur solange sie zu deinen Gefährten gehören. Sie sehen deinen Eintrag so, wie er gespeichert ist: deinen Namen, deine Strecke, die Farbe deines Umhangs, wann du sie zuletzt gemeldet hast, ob dein Kauf bestätigt ist und wann er geprüft wurde, und seit wann du dabei bist. Den Kaufeintrag sehen sie nie. Es gibt kein Verzeichnis, keine Suche und keine Möglichkeit für Fremde, dich zu finden: Die Datenbank ist so eingerichtet, dass der Eintrag einer Person nur von jemandem gelesen werden kann, der bereits mit ihr geht.</li>
@@ -137,7 +157,7 @@
 <p><em>Tagebuch › Neu beginnen › Den Abstieg zurücksetzen</em> löscht alle Schritte, Kilometer und Kapitel. Das Deinstallieren der App entfernt alle ihre Daten vom Gerät.</p>
 
 <h2 id="loeschen">Gefährtenkonto löschen</h2>
-<p>Bist du nie Gefährten beigetreten, gibt es kein Konto zu löschen. Bist du es, gibt es zwei Wege:</p>
+<p>Hast du dich nie über Google angemeldet und bist nie Gefährten beigetreten, gibt es kein Konto zu löschen. Für eine Google-Anmeldung nutze Tagebuch &rsaquo; Speicherstand löschen oder schreib uns, wie unter &bdquo;Über Google anmelden&ldquo; beschrieben; das löscht auch dein Gefährtenkonto. Bist du nur Gefährten beigetreten, gibt es zwei Wege:</p>
 <ul>
   <li><strong>In der App:</strong> <em>Tagebuch &rsaquo; Deine Gefährten &rsaquo; Die Gefährten ganz verlassen</em>. Damit wird das Konto sofort gelöscht.</li>
   <li><strong>Ohne die App</strong>, etwa nach dem Deinstallieren oder wenn das Telefon verloren ist: eine E-Mail an <a href="mailto:domino051@gmail.com?subject=Gef%C3%A4hrtenkonto%20l%C3%B6schen">domino051@gmail.com</a> mit dem Betreff &bdquo;Gefährtenkonto löschen&ldquo;. Nenne den Namen, unter dem du gegangen bist, und wenn möglich den Namen eines Gefährten, denn Namen sind nicht eindeutig. Wir löschen das Konto innerhalb von 30 Tagen und antworten, sobald es erledigt ist.</li>
@@ -145,7 +165,7 @@
 <p>In beiden Fällen wird alles gelöscht, was der Abschnitt zu den Gefährten oben aufzählt: das anonyme Konto, dein Name, deine Strecke, jede Verbindung zu dir und die Verknüpfung deines Kaufs mit diesem Konto. Erhalten bleiben die Meldungen von Google Play zu Käufen und Erstattungen, jeweils unter einem Einweg-Hash des Belegs abgelegt und mit keinem Konto und keinem Namen verknüpft, damit ein erstatteter Beleg kein neues Konto freischalten kann. Dein Pilgrim-Kauf selbst bleibt bei deinem Google-Konto und wird auf jedem Telefon wiederhergestellt.</p>
 
 <h2>Kinder</h2>
-<p>Die App richtet sich nicht an Kinder unter 13 Jahren. Solange du keinen Gefährten beitrittst, erhebt sie von niemandem personenbezogene Daten; trittst du bei, sind die einzigen personenbezogenen Daten ein von dir selbst gewählter Anzeigename.</p>
+<p>Die App richtet sich nicht an Kinder unter 13 Jahren. Solange du dich nicht über Google anmeldest und keinen Gefährten beitrittst, erhebt sie von niemandem personenbezogene Daten.</p>
 
 <h2>Änderungen</h2>
 <p>Ändert sich diese Erklärung, wird die neue Fassung mit neuem Datum unter dieser Adresse veröffentlicht.</p>
